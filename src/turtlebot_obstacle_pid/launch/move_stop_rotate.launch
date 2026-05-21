@@ -1,0 +1,6 @@
+<launch>
+    <node pkg="turtlebot_obstacle_pid"
+          type="move_stop_rotate.py"
+          name="move_stop_rotate_node"
+          output="screen" />
+</launch>
